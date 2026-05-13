@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virat Kohli - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Source+Sans+3:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    * { scroll-behavior: smooth; }
+    .font-heading { font-family: 'Oswald', sans-serif; }
+    .font-body { font-family: 'Source Sans 3', sans-serif; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-40px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes scaleIn {
+      from { opacity: 0; transform: scale(0.85); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .anim-fade { animation: fadeUp 0.7s ease forwards; }
+    .anim-slide { animation: slideIn 0.6s ease forwards; }
+    .anim-scale { animation: scaleIn 0.5s ease forwards; }
+    .delay-1 { animation-delay: 0.1s; opacity: 0; }
+    .delay-2 { animation-delay: 0.2s; opacity: 0; }
+    .delay-3 { animation-delay: 0.3s; opacity: 0; }
+    .delay-4 { animation-delay: 0.4s; opacity: 0; }
+    .delay-5 { animation-delay: 0.5s; opacity: 0; }
+    .delay-6 { animation-delay: 0.6s; opacity: 0; }
+    .delay-7 { animation-delay: 0.7s; opacity: 0; }
+
+    .stat-card:hover { transform: translateY(-6px); }
+    .stat-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+
+    .nav-link { position: relative; }
+    .nav-link::after {
+      content: ''; position: absolute; bottom: -2px; left: 0; width: 0;
+      height: 2px; transition: width 0.3s ease;
+    }
+    .nav-link:hover::after { width: 100%; }
+
+    .milestone-item { transition: transform 0.3s ease; }
+    .milestone-item:hover { transform: translateX(8px); }
+
+    .trophy-icon { transition: transform 0.3s ease; }
+    .trophy-icon:hover { transform: rotate(12deg) scale(1.1); }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-body overflow-auto" style="background-color: #0a0a0f;"><!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300" style="background: rgba(10,10,15,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(200,170,110,0.15);">
+   <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"><a href="#home" class="font-heading text-2xl font-bold tracking-wider" style="color: #c8aa6e;">VK<span style="color: #e8e0d0;">18</span></a>
+    <div class="hidden md:flex gap-8"><a href="#home" class="nav-link text-sm font-semibold uppercase tracking-widest" style="color: #e8e0d0;">Home<span class="after" style="background-color:#c8aa6e;"></span></a> <a href="#about" class="nav-link text-sm font-semibold uppercase tracking-widest" style="color: #e8e0d0;">About</a> <a href="#career" class="nav-link text-sm font-semibold uppercase tracking-widest" style="color: #e8e0d0;">Career</a> <a href="#portfolio" class="nav-link text-sm font-semibold uppercase tracking-widest" style="color: #e8e0d0;">Portfolio</a> <a href="#contact" class="nav-link text-sm font-semibold uppercase tracking-widest" style="color: #e8e0d0;">Contact</a>
+    </div><button id="mobileMenuBtn" class="md:hidden" style="color: #c8aa6e;"> <i data-lucide="menu" style="width:28px;height:28px;"></i> </button>
+   </div>
+   <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 flex flex-col gap-3"><a href="#home" class="text-sm font-semibold uppercase tracking-widest py-2" style="color: #e8e0d0;">Home</a> <a href="#about" class="text-sm font-semibold uppercase tracking-widest py-2" style="color: #e8e0d0;">About</a> <a href="#career" class="text-sm font-semibold uppercase tracking-widest py-2" style="color: #e8e0d0;">Career</a> <a href="#portfolio" class="text-sm font-semibold uppercase tracking-widest py-2" style="color: #e8e0d0;">Portfolio</a> <a href="#contact" class="text-sm font-semibold uppercase tracking-widest py-2" style="color: #e8e0d0;">Contact</a>
+   </div>
+  </nav><!-- Hero Section -->
+  <section id="home" class="w-full relative overflow-hidden" style="min-height: 100%; background: linear-gradient(135deg, #0a0a0f 0%, #1a1520 40%, #0d1a2a 100%);">
+   <div class="absolute inset-0" style="background: radial-gradient(circle at 70% 30%, rgba(200,170,110,0.08) 0%, transparent 60%);"></div>
+   <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-center gap-12 pt-32 pb-20 relative z-10">
+    <div class="flex-1 text-center md:text-left">
+     <p class="anim-fade delay-1 text-sm uppercase tracking-[0.3em] font-semibold mb-4" style="color: #c8aa6e;">Indian Cricket Legend</p>
+     <h1 id="heroTitle" class="anim-fade delay-2 font-heading text-5xl md:text-7xl font-bold leading-tight mb-4" style="color: #e8e0d0;">VIRAT<br><span style="color: #c8aa6e;">KOHLI</span></h1>
+     <p id="heroSubtitle" class="anim-fade delay-3 text-lg md:text-xl max-w-lg mb-8" style="color: #9a9490;">The King of Modern Cricket — Record-breaker, Run-machine, and an icon of relentless determination.</p>
+     <div class="anim-fade delay-4 flex gap-4 justify-center md:justify-start"><a href="#career" class="px-8 py-3 font-heading font-semibold uppercase tracking-wider text-sm rounded-sm transition-all duration-300 hover:brightness-110" style="background-color: #c8aa6e; color: #0a0a0f;">Explore Career</a> <a href="#contact" class="px-8 py-3 font-heading font-semibold uppercase tracking-wider text-sm rounded-sm border transition-all duration-300 hover:bg-white/5" style="border-color: #c8aa6e; color: #c8aa6e;">Contact</a>
+     </div>
+    </div>
+    <div class="flex-1 flex justify-center anim-scale delay-3">
+     <div class="relative">
+      <div class="w-64 h-64 md:w-80 md:h-80 rounded-full flex items-center justify-center" style="background: linear-gradient(135deg, #c8aa6e, #8a6f3e); box-shadow: 0 0 60px rgba(200,170,110,0.25);">
+       <div class="w-56 h-56 md:w-72 md:h-72 rounded-full flex items-center justify-center" style="background-color: #0a0a0f;"><span class="font-heading text-8xl md:text-9xl font-bold" style="color: #c8aa6e;">18</span>
+       </div>
+      </div>
+      <div class="absolute -bottom-4 -right-4 px-4 py-2 rounded-sm font-heading font-bold text-sm" style="background-color: #c8aa6e; color: #0a0a0f;">
+       🏏 RUN MACHINE
+      </div>
+     </div>
+    </div>
+   </div>
+   <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce" style="color: #c8aa6e;"><i data-lucide="chevron-down" style="width:28px; height:28px;"></i>
+   </div>
+  </section><!-- About Section -->
+  <section id="about" class="w-full py-24" style="background-color: #0f0f17;">
+   <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16">
+     <p class="text-sm uppercase tracking-[0.3em] font-semibold mb-2" style="color: #c8aa6e;">Know More</p>
+     <h2 class="font-heading text-4xl md:text-5xl font-bold" style="color: #e8e0d0;">About Virat</h2>
+    </div>
+    <div class="flex flex-col md:flex-row gap-12 items-start">
+     <div class="flex-1">
+      <p id="aboutText" class="text-lg leading-relaxed mb-6" style="color: #9a9490;">Virat Kohli, born on November 5, 1988, in Delhi, is one of the greatest batsmen to ever grace the game of cricket. Known for his aggressive batting, exceptional fitness, and passionate leadership, Kohli has transformed Indian cricket with his never-give-up attitude.</p>
+      <p class="text-lg leading-relaxed mb-8" style="color: #9a9490;">He led India to numerous victories across all formats and holds multiple world records. His journey from the streets of Delhi to becoming the captain of India is nothing short of inspirational.</p>
+      <div class="grid grid-cols-2 gap-4">
+       <div class="p-4 rounded-sm" style="background-color: rgba(200,170,110,0.08); border: 1px solid rgba(200,170,110,0.15);">
+        <p class="font-heading text-2xl font-bold" style="color: #c8aa6e;">🗓️ Born</p>
+        <p class="text-sm mt-1" style="color: #9a9490;">5 Nov, 1988</p>
+       </div>
+       <div class="p-4 rounded-sm" style="background-color: rgba(200,170,110,0.08); border: 1px solid rgba(200,170,110,0.15);">
+        <p class="font-heading text-2xl font-bold" style="color: #c8aa6e;">📍 Delhi</p>
+        <p class="text-sm mt-1" style="color: #9a9490;">India</p>
+       </div>
+       <div class="p-4 rounded-sm" style="background-color: rgba(200,170,110,0.08); border: 1px solid rgba(200,170,110,0.15);">
+        <p class="font-heading text-2xl font-bold" style="color: #c8aa6e;">🏏 RHB</p>
+        <p class="text-sm mt-1" style="color: #9a9490;">Right-hand Bat</p>
+       </div>
+       <div class="p-4 rounded-sm" style="background-color: rgba(200,170,110,0.08); border: 1px solid rgba(200,170,110,0.15);">
+        <p class="font-heading text-2xl font-bold" style="color: #c8aa6e;">👑 Captain</p>
+        <p class="text-sm mt-1" style="color: #9a9490;">2013–2022</p>
+       </div>
+      </div>
+     </div>
+     <div class="flex-1">
+      <div class="grid grid-cols-2 gap-6">
+       <div class="stat-card p-6 rounded-sm text-center" style="background: linear-gradient(135deg, rgba(200,170,110,0.12), rgba(200,170,110,0.04)); border: 1px solid rgba(200,170,110,0.2);">
+        <p class="font-heading text-4xl font-bold" style="color: #c8aa6e;">80+</p>
+        <p class="text-sm mt-2 uppercase tracking-wider font-semibold" style="color: #9a9490;">Centuries</p>
+       </div>
+       <div class="stat-card p-6 rounded-sm text-center" style="background: linear-gradient(135deg, rgba(200,170,110,0.12), rgba(200,170,110,0.04)); border: 1px solid rgba(200,170,110,0.2);">
+        <p class="font-heading text-4xl font-bold" style="color: #c8aa6e;">27K+</p>
+        <p class="text-sm mt-2 uppercase tracking-wider font-semibold" style="color: #9a9490;">Intl Runs</p>
+       </div>
+       <div class="stat-card p-6 rounded-sm text-center" style="background: linear-gradient(135deg, rgba(200,170,110,0.12), rgba(200,170,110,0.04)); border: 1px solid rgba(200,170,110,0.2);">
+        <p class="font-heading text-4xl font-bold" style="color: #c8aa6e;">500+</p>
+        <p class="text-sm mt-2 uppercase tracking-wider font-semibold" style="color: #9a9490;">Matches</p>
+       </div>
+       <div class="stat-card p-6 rounded-sm text-center" style="background: linear-gradient(135deg, rgba(200,170,110,0.12), rgba(200,170,110,0.04)); border: 1px solid rgba(200,170,110,0.2);">
+        <p class="font-heading text-4xl font-bold" style="color: #c8aa6e;">50+</p>
+        <p class="text-sm mt-2 uppercase tracking-wider font-semibold" style="color: #9a9490;">Avg (ODI)</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Career Timeline -->
+  <section id="career" class="w-full py-24" style="background-color: #0a0a0f;">
+   <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16">
+     <p class="text-sm uppercase tracking-[0.3em] font-semibold mb-2" style="color: #c8aa6e;">Journey</p>
+     <h2 class="font-heading text-4xl md:text-5xl font-bold" style="color: #e8e0d0;">Career Timeline</h2>
+    </div>
+    <div class="relative">
+     <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px" style="background: linear-gradient(to bottom, transparent, #c8aa6e, transparent);"></div>
+     <div class="space-y-12"><!-- Timeline Items -->
+      <div class="milestone-item flex flex-col md:flex-row items-center gap-6">
+       <div class="flex-1 md:text-right">
+        <div class="inline-block p-6 rounded-sm" style="background-color: rgba(200,170,110,0.06); border: 1px solid rgba(200,170,110,0.15);"><span class="font-heading text-sm font-bold tracking-wider" style="color: #c8aa6e;">2006</span>
+         <h3 class="font-heading text-xl font-bold mt-1" style="color: #e8e0d0;">U-19 Debut</h3>
+         <p class="text-sm mt-2" style="color: #9a9490;">Made his mark in U-19 cricket for India, showcasing his immense talent at a young age.</p>
+        </div>
+       </div>
+       <div class="w-4 h-4 rounded-full z-10 flex-shrink-0" style="background-color: #c8aa6e; box-shadow: 0 0 12px rgba(200,170,110,0.5);"></div>
+       <div class="flex-1"></div>
+      </div>
+      <div class="milestone-item flex flex-col md:flex-row items-center gap-6">
+       <div class="flex-1"></div>
+       <div class="w-4 h-4 rounded-full z-10 flex-shrink-0" style="background-color: #c8aa6e; box-shadow: 0 0 12px rgba(200,170,110,0.5);"></div>
+       <div class="flex-1">
+        <div class="inline-block p-6 rounded-sm" style="background-color: rgba(200,170,110,0.06); border: 1px solid rgba(200,170,110,0.15);"><span class="font-heading text-sm font-bold tracking-wider" style="color: #c8aa6e;">2008</span>
+         <h3 class="font-heading text-xl font-bold mt-1" style="color: #e8e0d0;">🏆 U-19 World Cup Winner</h3>
+         <p class="text-sm mt-2" style="color: #9a9490;">Led India to victory in the U-19 World Cup &amp; made his ODI debut for India vs Sri Lanka.</p>
+        </div>
+       </div>
+      </div>
+      <div class="milestone-item flex flex-col md:flex-row items-center gap-6">
+       <div class="flex-1 md:text-right">
+        <div class="inline-block p-6 rounded-sm" style="background-color: rgba(200,170,110,0.06); border: 1px solid rgba(200,170,110,0.15);"><span class="font-heading text-sm font-bold tracking-wider" style="color: #c8aa6e;">2011</span>
+         <h3 class="font-heading text-xl font-bold mt-1" style="color: #e8e0d0;">🏆 ICC World Cup Champion</h3>
+         <p class="text-sm mt-2" style="color: #9a9490;">Part of the historic Indian squad that won the Cricket World Cup on home soil.</p>
+        </div>
+       </div>
+       <div class="w-4 h-4 rounded-full z-10 flex-shrink-0" style="background-color: #c8aa6e; box-shadow: 0 0 12px rgba(200,170,110,0.5);"></div>
+       <div class="flex-1"></div>
+      </div>
+      <div class="milestone-item flex flex-col md:flex-row items-center gap-6">
+       <div class="flex-1"></div>
+       <div class="w-4 h-4 rounded-full z-10 flex-shrink-0" style="background-color: #c8aa6e; box-shadow: 0 0 12px rgba(200,170,110,0.5);"></div>
+       <div class="flex-1">
+        <div class="inline-block p-6 rounded-sm" style="background-color: rgba(200,170,110,0.06); border: 1px solid rgba(200,170,110,0.15);"><span class="font-heading text-sm font-bold tracking-wider" style="color: #c8aa6e;">2013</span>
+         <h3 class="font-heading text-xl font-bold mt-1" style="color: #e8e0d0;">Test Captaincy</h3>
+         <p class="text-sm mt-2" style="color: #9a9490;">Appointed India's Test captain. Began transforming India into a dominant force in Test cricket.</p>
+        </div>
+       </div>
+      </div>
+      <div class="milestone-item flex flex-col md:flex-row items-center gap-6">
+       <div class="flex-1 md:text-right">
+        <div class="inline-block p-6 rounded-sm" style="background-color: rgba(200,170,110,0.06); border: 1px solid rgba(200,170,110,0.15);"><span class="font-heading text-sm font-bold tracking-wider" style="color: #c8aa6e;">2017-2019</span>
+         <h3 class="font-heading text-xl font-bold mt-1" style="color: #e8e0d0;">🔥 Peak Domination</h3>
+         <p class="text-sm mt-2" style="color: #9a9490;">Smashed records across all formats. Fastest to 10K, 11K, 12K ODI runs. ICC Player of the Decade nominee.</p>
+        </div>
+       </div>
+       <div class="w-4 h-4 rounded-full z-10 flex-shrink-0" style="background-color: #c8aa6e; box-shadow: 0 0 12px rgba(200,170,110,0.5);"></div>
+       <div class="flex-1"></div>
+      </div>
+      <div class="milestone-item flex flex-col md:flex-row items-center gap-6">
+       <div class="flex-1"></div>
+       <div class="w-4 h-4 rounded-full z-10 flex-shrink-0" style="background-color: #c8aa6e; box-shadow: 0 0 12px rgba(200,170,110,0.5);"></div>
+       <div class="flex-1">
+        <div class="inline-block p-6 rounded-sm" style="background-color: rgba(200,170,110,0.06); border: 1px solid rgba(200,170,110,0.15);"><span class="font-heading text-sm font-bold tracking-wider" style="color: #c8aa6e;">2024</span>
+         <h3 class="font-heading text-xl font-bold mt-1" style="color: #e8e0d0;">🏆 T20 World Cup Champion</h3>
+         <p class="text-sm mt-2" style="color: #9a9490;">Player of the Tournament in T20 World Cup 2024. Retired from T20Is on the highest note possible.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Portfolio / Achievements -->
+  <section id="portfolio" class="w-full py-24" style="background-color: #0f0f17;">
+   <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16">
+     <p class="text-sm uppercase tracking-[0.3em] font-semibold mb-2" style="color: #c8aa6e;">Achievements</p>
+     <h2 class="font-heading text-4xl md:text-5xl font-bold" style="color: #e8e0d0;">Trophy Cabinet</h2>
+    </div><!-- Filter Tabs -->
+    <div class="flex flex-wrap justify-center gap-3 mb-12" id="filterTabs"><button data-filter="all" class="filter-btn active px-6 py-2 rounded-sm font-heading text-sm font-semibold uppercase tracking-wider transition-all duration-300" style="background-color: #c8aa6e; color: #0a0a0f;">All</button> <button data-filter="icc" class="filter-btn px-6 py-2 rounded-sm font-heading text-sm font-semibold uppercase tracking-wider transition-all duration-300" style="background-color: transparent; color: #c8aa6e; border: 1px solid rgba(200,170,110,0.3);">ICC Trophies</button> <button data-filter="records" class="filter-btn px-6 py-2 rounded-sm font-heading text-sm font-semibold uppercase tracking-wider transition-all duration-300" style="background-color: transparent; color: #c8aa6e; border: 1px solid rgba(200,170,110,0.3);">Records</button> <button data-filter="awards" class="filter-btn px-6 py-2 rounded-sm font-heading text-sm font-semibold uppercase tracking-wider transition-all duration-300" style="background-color: transparent; color: #c8aa6e; border: 1px solid rgba(200,170,110,0.3);">Awards</button>
+    </div>
+    <div id="achievementsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    </div>
+   </div>
+  </section><!-- Contact Section -->
+  <section id="contact" class="w-full py-24" style="background-color: #0a0a0f;">
+   <div class="max-w-4xl mx-auto px-6">
+    <div class="text-center mb-16">
+     <p class="text-sm uppercase tracking-[0.3em] font-semibold mb-2" style="color: #c8aa6e;">Get In Touch</p>
+     <h2 class="font-heading text-4xl md:text-5xl font-bold" style="color: #e8e0d0;">Contact</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+     <div>
+      <h3 class="font-heading text-2xl font-bold mb-6" style="color: #e8e0d0;">Let's Connect</h3>
+      <p class="mb-8" style="color: #9a9490;">For business inquiries, brand collaborations, or fan messages — reach out through the form or connect via social media.</p>
+      <div class="space-y-4">
+       <div class="flex items-center gap-4">
+        <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background-color: rgba(200,170,110,0.1);"><i data-lucide="mail" style="width:18px;height:18px;color:#c8aa6e;"></i>
+        </div><span id="contactEmail" style="color: #9a9490;">contact@viratkohli.com</span>
+       </div>
+       <div class="flex items-center gap-4">
+        <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background-color: rgba(200,170,110,0.1);"><i data-lucide="map-pin" style="width:18px;height:18px;color:#c8aa6e;"></i>
+        </div><span style="color: #9a9490;">New Delhi, India</span>
+       </div>
+      </div>
+      <div class="flex gap-4 mt-8"><a href="#" class="trophy-icon w-10 h-10 rounded-full flex items-center justify-center" style="background-color: rgba(200,170,110,0.1);"> <i data-lucide="instagram" style="width:18px;height:18px;color:#c8aa6e;"></i> </a> <a href="#" class="trophy-icon w-10 h-10 rounded-full flex items-center justify-center" style="background-color: rgba(200,170,110,0.1);"> <i data-lucide="twitter" style="width:18px;height:18px;color:#c8aa6e;"></i> </a> <a href="#" class="trophy-icon w-10 h-10 rounded-full flex items-center justify-center" style="background-color: rgba(200,170,110,0.1);"> <i data-lucide="facebook" style="width:18px;height:18px;color:#c8aa6e;"></i> </a>
+      </div>
+     </div>
+     <div>
+      <form id="contactForm" class="space-y-4">
+       <div><label for="name" class="block text-sm font-semibold mb-2" style="color: #e8e0d0;">Name</label> <input type="text" id="name" placeholder="Your Name" class="w-full px-4 py-3 rounded-sm text-sm outline-none transition-all duration-300 focus:ring-2" style="background-color: rgba(200,170,110,0.06); border: 1px solid rgba(200,170,110,0.2); color: #e8e0d0; --tw-ring-color: rgba(200,170,110,0.4);">
+       </div>
+       <div><label for="email" class="block text-sm font-semibold mb-2" style="color: #e8e0d0;">Email</label> <input type="email" id="email" placeholder="your@email.com" class="w-full px-4 py-3 rounded-sm text-sm outline-none transition-all duration-300 focus:ring-2" style="background-color: rgba(200,170,110,0.06); border: 1px solid rgba(200,170,110,0.2); color: #e8e0d0; --tw-ring-color: rgba(200,170,110,0.4);">
+       </div>
+       <div><label for="message" class="block text-sm font-semibold mb-2" style="color: #e8e0d0;">Message</label> <textarea id="message" rows="4" placeholder="Your message..." class="w-full px-4 py-3 rounded-sm text-sm outline-none transition-all duration-300 focus:ring-2 resize-none" style="background-color: rgba(200,170,110,0.06); border: 1px solid rgba(200,170,110,0.2); color: #e8e0d0; --tw-ring-color: rgba(200,170,110,0.4);"></textarea>
+       </div><button type="submit" class="w-full py-3 font-heading font-semibold uppercase tracking-wider text-sm rounded-sm transition-all duration-300 hover:brightness-110" style="background-color: #c8aa6e; color: #0a0a0f;"> Send Message </button>
+       <div id="formFeedback" class="hidden text-center py-3 rounded-sm text-sm font-semibold" style="background-color: rgba(200,170,110,0.1); color: #c8aa6e;"></div>
+      </form>
+     </div>
+    </div>
+   </div>
+  </section><!-- Footer -->
+  <footer class="w-full py-8" style="background-color: #07070b; border-top: 1px solid rgba(200,170,110,0.1);">
+   <div class="max-w-6xl mx-auto px-6 text-center">
+    <p class="font-heading text-lg font-bold tracking-wider mb-2" style="color: #c8aa6e;">VK18</p>
+    <p class="text-sm" style="color: #9a9490;">© 2024 Virat Kohli Portfolio. All rights reserved.</p>
+   </div>
+  </footer>
+  <script>
+    // Achievements data
+    const achievements = [
+      { cat: 'icc', icon: '🏆', title: '2011 ODI World Cup', desc: 'Key member of India\'s World Cup-winning squad on home soil.' },
+      { cat: 'icc', icon: '🏆', title: '2013 ICC Champions Trophy', desc: 'Won the ICC Champions Trophy with Team India in England.' },
+      { cat: 'icc', icon: '🏆', title: '2024 T20 World Cup', desc: 'Player of the Tournament. Led India to T20 World Cup glory.' },
+      { cat: 'records', icon: '📊', title: 'Fastest to 8K-12K ODI Runs', desc: 'Broke Sachin\'s records for fastest to multiple ODI run milestones.' },
+      { cat: 'records', icon: '📊', title: '50 Test Centuries', desc: 'Joined the elite club of batters with 50+ centuries in Test cricket.' },
+      { cat: 'records', icon: '📊', title: 'Most ODI Centuries (50)', desc: 'Surpassed Sachin Tendulkar\'s record of 49 ODI centuries.' },
+      { cat: 'awards', icon: '🎖️', title: 'Padma Shri (2017)', desc: 'Awarded India\'s fourth-highest civilian honor for sports excellence.' },
+      { cat: 'awards', icon: '🎖️', title: 'Khel Ratna (2018)', desc: 'Received India\'s highest sporting honor, the Rajiv Gandhi Khel Ratna.' },
+      { cat: 'awards', icon: '🎖️', title: 'ICC Cricketer of the Decade', desc: 'Named ICC Male Cricketer of the Decade (2011–2020).' },
+    ];
+
+    function renderAchievements(filter = 'all') {
+      const grid = document.getElementById('achievementsGrid');
+      grid.innerHTML = '';
+      const items = filter === 'all' ? achievements : achievements.filter(a => a.cat === filter);
+      items.forEach((a, i) => {
+        const card = document.createElement('div');
+        card.className = 'anim-fade p-6 rounded-sm stat-card';
+        card.style.cssText = `background: linear-gradient(135deg, rgba(200,170,110,0.08), rgba(200,170,110,0.02)); border: 1px solid rgba(200,170,110,0.15); animation-delay: ${i * 0.08}s; opacity: 0;`;
+        card.innerHTML = `
+          <div class="trophy-icon text-4xl mb-4">${a.icon}</div>
+          <h3 class="font-heading text-lg font-bold mb-2" style="color: #e8e0d0;">${a.title}</h3>
+          <p class="text-sm" style="color: #9a9490;">${a.desc}</p>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    // Filter tabs
+    document.getElementById('filterTabs').addEventListener('click', e => {
+      const btn = e.target.closest('.filter-btn');
+      if (!btn) return;
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.style.backgroundColor = 'transparent';
+        b.style.color = '#c8aa6e';
+        b.style.border = '1px solid rgba(200,170,110,0.3)';
+      });
+      btn.style.backgroundColor = '#c8aa6e';
+      btn.style.color = '#0a0a0f';
+      btn.style.border = 'none';
+      renderAchievements(btn.dataset.filter);
+    });
+
+    // Mobile menu
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    });
+    document.getElementById('mobileMenu').addEventListener('click', e => {
+      if (e.target.tagName === 'A') document.getElementById('mobileMenu').classList.add('hidden');
+    });
+
+    // Contact form
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const fb = document.getElementById('formFeedback');
+      fb.textContent = '✅ Message sent successfully! Thank you.';
+      fb.classList.remove('hidden');
+      e.target.reset();
+      setTimeout(() => fb.classList.add('hidden'), 4000);
+    });
+
+    // Init
+    renderAchievements();
+    lucide.createIcons();
+
+    // Element SDK
+    const defaultConfig = {
+      hero_title: 'VIRAT KOHLI',
+      hero_subtitle: 'The King of Modern Cricket — Record-breaker, Run-machine, and an icon of relentless determination.',
+      about_text: 'Virat Kohli, born on November 5, 1988, in Delhi, is one of the greatest batsmen to ever grace the game of cricket. Known for his aggressive batting, exceptional fitness, and passionate leadership, Kohli has transformed Indian cricket with his never-give-up attitude.',
+      contact_email: 'contact@viratkohli.com',
+      background_color: '#0a0a0f',
+      surface_color: '#0f0f17',
+      text_color: '#e8e0d0',
+      accent_color: '#c8aa6e',
+      muted_color: '#9a9490',
+      font_family: 'Source Sans 3',
+      font_size: 16
+    };
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => {
+        const c = key => config[key] || defaultConfig[key];
+
+        document.getElementById('heroTitle').innerHTML = `${c('hero_title').split(' ')[0] || 'VIRAT'}<br><span style="color:${c('accent_color')}">${c('hero_title').split(' ').slice(1).join(' ') || 'KOHLI'}</span>`;
+        document.getElementById('heroSubtitle').textContent = c('hero_subtitle');
+        document.getElementById('aboutText').textContent = c('about_text');
+        document.getElementById('contactEmail').textContent = c('contact_email');
+
+        const font = c('font_family');
+        document.body.style.fontFamily = `${font}, 'Source Sans 3', sans-serif`;
+
+        const size = c('font_size');
+        document.body.style.fontSize = `${size}px`;
+      },
+      mapToCapabilities: (config) => {
+        const c = key => config[key] || defaultConfig[key];
+        const mut = (key) => ({
+          get: () => c(key),
+          set: (v) => { config[key] = v; window.elementSdk.setConfig({ [key]: v }); }
+        });
+        return {
+          recolorables: [mut('background_color'), mut('surface_color'), mut('text_color'), mut('accent_color'), mut('muted_color')],
+          borderables: [],
+          fontEditable: mut('font_family'),
+          fontSizeable: mut('font_size')
+        };
+      },
+      mapToEditPanelValues: (config) => {
+        const c = key => config[key] || defaultConfig[key];
+        return new Map([
+          ['hero_title', c('hero_title')],
+          ['hero_subtitle', c('hero_subtitle')],
+          ['about_text', c('about_text')],
+          ['contact_email', c('contact_email')]
+        ]);
+      }
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9fb0e24723ec0524',t:'MTc3ODY2NzEzNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
